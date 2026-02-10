@@ -66,7 +66,4 @@ public class LionTest {
         assertEquals("Используйте допустимые значения пола животного - самец или самка", exception.getMessage());
     }
 
-
-
-
 }

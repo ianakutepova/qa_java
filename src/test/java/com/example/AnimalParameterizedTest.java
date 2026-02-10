@@ -24,7 +24,7 @@ public class AnimalParameterizedTest {
         this.expectedFood = expectedFood;
     }
 
-    @Parameterized.Parameters
+    @Parameterized.Parameters(name = "AnimalParameterizedTestData: {0} {1}")
     public static Object[][] data() {
         return new Object[][]{
                 {"Травоядное", List.of("Трава", "Различные растения")},
